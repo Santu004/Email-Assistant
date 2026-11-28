@@ -1,0 +1,33 @@
+# ── Environment / secrets ──
+.env
+.env.local
+.env.production
+client_secret*.json
+
+# ── Python ──
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# ── Node / Frontend ──
+node_modules/
+.next/
+out/
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+
+# ── Docker ──
+docker-compose.override.yml
